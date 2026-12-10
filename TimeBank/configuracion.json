@@ -1,0 +1,3 @@
+{
+  "CadenaConexion": "Server=localhost;Database=TimeBankDB;Trusted_Connection=True;TrustServerCertificate=True;"
+}
